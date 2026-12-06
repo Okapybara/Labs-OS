@@ -1,0 +1,18 @@
+# Бинарные файлы
+child1
+child2
+parent
+main
+a.out
+lab2
+lib1.so
+lib2.so
+prog1
+prog2
+
+# Папки не игнорировать
+!lab1/
+!lab2/
+!lab3/
+!lab4/
+!Course_project/

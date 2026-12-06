@@ -12,7 +12,7 @@
 - Родитель — выводит итоговый результат на стандартный вывод (терминал).
 
 Компиляция:
-```
+```bash
 gcc child1.c -o child1 -lrt -pthread
 gcc child2.c -o child2 -lrt -pthread
 gcc parent.c -o parent -lrt -pthread
